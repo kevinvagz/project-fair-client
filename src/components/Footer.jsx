@@ -1,8 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 
-
-
 function Footer() {
   return (
     <div className='d-flex justify-content-center align-items-center bg-primary'
@@ -18,7 +16,18 @@ function Footer() {
             <p style={{ color: 'white', textAlign: 'justify' }}>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quam aliquam commodi recusandae vel, similique cumque libero obcaecati reiciendis, tenetur inventore nam quaerat nesciunt, optio voluptate odio hic dicta excepturi. Nemo!</p>
           </div>
           {/* // second sdivison */}
-        
+          <div className='links d-flex flex-column ms-5' style={{ color: 'white' }}>
+            <h6 style={{ color: 'white', fontWeight: '700' }}>LINKS</h6>
+            <Link to={'/'} style={{ textDecoration: 'none', color: 'white' }}>
+              HOME
+            </Link>
+            <Link to={'/cart'} style={{ textDecoration: 'none', color: 'white' }}>
+              CART
+            </Link>
+            <Link to={'/wishlist'} style={{ textDecoration: 'none', color: 'white' }}>
+              WISH LIST
+            </Link>
+
           </div>
           <div className='links d-flex flex-column ms-5' style={{ color: 'white' }}>
             <h6 style={{ color: 'white', fontWeight: '700' }}>GUIDES</h6>
@@ -27,7 +36,13 @@ function Footer() {
             REACT BOOTSTRAP
             <br />
             FONT AWESOME
-         
+          </div>
+          <div className='contact_us ms-5' style={{ color: 'white' }}>
+            <h6 style={{ color: 'white', fontWeight: '700' }}>CONTACT US</h6>
+            <div className='d-flex'>
+              <input type="text" name="" placeholder='Enter Your Email' className='form-control' />
+              <button className='btn btn-warning ms-3'>SUBSCRIBE</button>
+            </div>
             <div className='d-flex justify-content-evenly align-items-center mt-3'>
               <i class="fa-brands fa-instagram fa-2x"></i>
               <i class="fa-brands fa-x-twitter fa-2x"></i>

@@ -13,11 +13,6 @@ function Header() {
               <i class="fa-brands fa-stack-overflow me-3 text-warning"></i>
               PROJECT FAIR
             </Navbar.Brand>
-            <Link to="/" style={{textDecoration:'none'}}>
-            <Navbar.Brand >
-              <i class="fa-brands fa-stack-overflow me-3 text-warning"></i>
-              PROJECT FAIR
-            </Navbar.Brand>
           </Link>
           <button className='btn btn-warning'><i class="fa-solid fa-power-off me-2"></i>LOGOUT</button>
         </Container>
