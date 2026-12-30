@@ -1,16 +1,51 @@
-# React + Vite
+# Project Fair — Client
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Frontend application for **Project Fair**, a full-stack MERN platform where developers can showcase, manage, and browse projects.
 
-Currently, two official plugins are available:
+> **Status:** Active Development — Core UI layout, pages, and reusable components are in place. Backend API integration (`project-fair-server`) and authentication are next.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- **Home (`Home`):** Landing page and project showcase preview.
+- **Authentication (`Auth`):** User registration and login screens.
+- **Dashboard (`Dashboard`):** Workspace to add, edit, and manage personal projects along with profile details.
+- **Projects (`Project`):** Browse and explore submitted projects.
 
-## React Compiler
+## Tech Stack
+- **Frontend:** React (Vite)
+- **Routing:** React Router
+- **Styling:** Bootstrap / React-Bootstrap
+- **Backend (Planned):** Node.js, Express, MongoDB, Mongoose, JWT, Multer
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Project Structure
+```text
+src/
+├── components/
+│   ├── AddProject.jsx
+│   ├── EditProject.jsx
+│   ├── Footer.jsx
+│   ├── Header.jsx
+│   ├── MyProject.jsx
+│   ├── Profile.jsx
+│   └── ProjectCard.jsx
+├── pages/
+│   ├── Auth.jsx
+│   ├── Dashboard.jsx
+│   ├── Home.jsx
+│   └── Project.jsx
+├── App.jsx
+└── main.jsx
+```
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/kevinvagz/project-fair-client.git](https://github.com/kevinvagz/project-fair-client.git)
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the Vite development server:
+   ```bash
+   npm run dev
+   ```
