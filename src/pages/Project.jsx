@@ -3,24 +3,31 @@ import ProjectCard from '../components/ProjectCard'
 
 function Project() {
   return (
-    <>
-      <div className='container-fluid'>
-        <h3 className='text-center mt-5 text-warning'>EXPLORE PROJETCS</h3>
-      </div>
-      <div className='row my-5'>
-        <div className='col-md-4'></div>
-        <div className='col-md-4 d-flex'>
-          <input type="text" className='form-control' placeholder='Search By Technologies' />
-          <i className="fa-solid fa-magnifying-glass" style={{ marginTop: '12px', marginLeft: "-30px", color: 'orange' }}></i>
+    <div className='container py-5'>
+      <h3 className='text-center text-warning fw-bold mb-4'>EXPLORE PROJECTS</h3>
+
+      <div className='row justify-content-center mb-5'>
+        <div className='col-11 col-sm-8 col-md-6 col-lg-5'>
+          <div className='position-relative'>
+            <input
+              type="text"
+              className='form-control pe-5 shadow-sm'
+              placeholder='Search By Technologies'
+            />
+            <i
+              className="fa-solid fa-magnifying-glass position-absolute top-50 end-0 translate-middle-y me-3 text-warning"
+              style={{ pointerEvents: 'none' }}
+            ></i>
+          </div>
         </div>
-        <div className='col-md-4'></div>
       </div>
-      <div className='row my-5 p-5'>
-        <div className='col-md-4 p-3'>
+
+      <div className='row g-4'>
+        <div className='col-sm-12 col-md-6 col-lg-4'>
           <ProjectCard />
         </div>
       </div>
-    </>
+    </div>
   )
 }
 
